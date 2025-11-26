@@ -1,0 +1,493 @@
+body{ background-color: rgb(235, 235, 235);margin:0px; }   
+
+*{font-family: Arial, Helvetica, sans-serif; font-size: 13px;color:rgb(99, 99, 99);box-sizing:border-box;
+  padding:0px; margin:0px;}
+/* allgemeine Eigenschaften für alle LinkButtons */
+a {padding:0px; margin:0px;
+         text-decoration: none;}
+ul{
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+}
+li{
+    margin: 0px;
+    padding: 0px;
+}
+/*--------------*/
+
+.HeaderBox{
+    height: 937px;
+    width: 100%;
+    overflow: hidden;
+    
+}
+
+
+
+/*-----------------------Backr.video-------------------------*/
+.BackroundVideo{
+    width: 100%;
+}
+
+/*
+@media (min-aspect-ratio: 16/8) {
+    .BackroundVideo{
+        width: 100%;
+        height: auto;
+    }
+    
+}
+@media (max-aspect-ratio: 16/8) {
+    .BackroundVideo{
+        width: auto;
+        height: 100%;
+    }
+    
+}
+*/
+@media (max-width: 767px) {
+    .BackroundVideo{
+        display: none;
+    }
+    .HeaderBox{
+        background: url("../fotos/SpaceFoto.png");
+        background: cover;
+        height: 400px;
+    
+    }
+}
+/*-----------------------Backr.video-------------------------*/
+
+
+/*-----------------------NavBox-------------------------*/
+.NavBox{
+    background-color: rgba(45, 52, 59, 0.671);
+    position: fixed;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+    height: 70px;
+    padding-right: 2%;
+    padding-left: 1%;
+    
+}
+
+.MenuBox{
+background-color: rgba(49, 76, 158, 0);
+height: 60px;
+width: 520px;
+
+
+}
+
+.logo{
+    margin-top: 5px;
+    cursor: pointer;
+    width: 175px;
+    
+}
+
+.nav_links{
+    display:flex;
+    justify-content:space-around;
+}
+
+.nav_links li a {
+    transition: all 0.3 ease 0s;
+    display:block;
+    width: 100px;
+    height: 45px;
+    background-color: rgba(47, 50, 59, 0);
+    margin: 8px;
+    padding: 9px; 
+    border-radius: 1.5px;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(193, 230, 255);
+    box-sizing: border-box;
+    
+}
+
+.nav_links li a:hover {
+    background-color: rgba(252, 252, 252, 0.89);
+    color: rgb(31, 30, 30);
+    opacity: 1;
+}
+
+/*-----------------------NavBox-------------------------*/
+
+/*-----------------------PushDown-------------------------*/
+
+.PushDownBox{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    position: absolute;
+    z-index: 100;
+    background-color: rgba(45, 52, 59, 0.384);
+    bottom: 0px;
+    left: 0px;
+    cursor: pointer;
+
+}
+.PushDownBox:hover{
+    opacity: 100%;
+    background-color: rgba(162, 185, 209, 0.384);
+
+}
+
+.Button{
+    margin: auto;
+    cursor: pointer;
+    width: 80px;
+}
+
+/*-----------------------PushDown-------------------------*/
+
+/*-----------------------ContentBox-------------------------*/
+.ContentBox{
+    background-color: rgb(235, 235, 235);
+    min-height: 1100px;
+    width: 100%;
+}
+/*-------------SiteBox1---------------*/
+
+.SiteBox_1{
+    background-color: rgba(134, 153, 163, 0);
+    min-height: 937px;
+    width: 85%;
+    margin: 0 auto;
+}
+.TextBox{
+    height: 70px;
+    max-width: 28%;
+    background-color: rgba(134, 153, 163, 0);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 150px;
+    padding-top: 20px;
+    border-radius: 2px;
+    
+}
+.TextBox h1{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(83, 83, 83);
+}
+
+.DetalBoxContainer{
+    margin-top: 50px;
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+  /*  flex-direction: column; */
+}
+
+.DetailBox_1{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(45, 52, 59, 0.829);
+}
+
+.ImgBox{
+    margin-top: 25px;
+    width: 700px;
+    height: 500px;
+    display: block;
+    border-radius: 3px;
+    margin-right: 80px;
+    
+}
+
+.DetailBox_2{
+    margin-top: 25px;
+    width: 470px;
+    height: 500px;
+    background-color: rgba(159, 176, 185, 0);
+    padding: 5px;
+    
+    border-radius: 3px;
+}
+
+.Detail_img{
+    
+    width: 100px;
+    height: 490px;
+    float:left
+}
+.Detail_img img{
+    padding-top: 23px;
+    
+}
+
+.img1{
+    width: 85px;
+    margin-top: 5px;
+    
+}
+.img2{
+    width: 85px;
+    margin-left: 5px;
+    margin-top: 10px;
+}
+.img3{
+    width: 80px;
+    margin-left: 5px;
+    margin-top: 10px;
+}
+.img4{
+    width: 80px;
+    margin-left: 5px;
+    margin-top: 15px;
+}
+.DetailContainer{
+    
+    width: 360px;
+    height: 490px;
+    float: right;
+}
+
+.DetailsBoxing{
+    background-color: rgba(159, 176, 185, 0.288);
+    
+    width: 360px;
+    height: 100px;
+    margin-top: 20px;
+}
+.DetailsBoxing{
+    padding: 10px;
+}
+
+.Details1{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+    
+    margin-top: 25;
+}
+.Details2{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+    
+    margin-top: 25;
+}
+.Details3{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+    
+    margin-top: 25;
+}
+.Details4{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+    
+    margin-top: 25;
+}
+/*-------------SiteBox1---------------*/
+
+/*-------------SiteBox2---------------*/
+.SiteBox_2{
+    background-color: rgb(117, 168, 197);
+    min-height: 380px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 0px;
+}
+
+.Backround_Img{
+    width: 100%;
+    height: 380px; ;
+}
+
+.BackroundImgBox{
+    padding-top: 35px;
+    
+    height: 380px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.Img_text{
+    background-color: rgba(159, 176, 185, 0.288);
+    width: 70%;
+    border-radius: 8px;
+    margin: auto;
+    margin-top: 35px;
+    padding: 15px;
+    text-align: center;
+}
+
+.Img_text a{
+ 
+    font-size: 20px;
+    font-weight: 550;
+    text-align: center;
+    
+}
+.Buttonclick{
+    background-color:rgb(29, 162, 250);
+    width: 250px;
+    height: 70px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 70px;
+    padding-top:18px;
+    border-radius: 7px;
+    
+ 
+    font-size: 25px;
+    font-weight: 550;
+    text-align: center;
+    color: rgb(235, 235, 235);
+}
+.Buttonclick:hover{
+    box-shadow: 3px 3px 2px;
+    background-color: rgb(226, 252, 255);
+    color: rgb(68, 68, 68);
+}
+
+/*-------------SiteBox2---------------*/
+
+/*-------------SiteBox3---------------*/
+.SiteBox_3{
+    background-color: rgb(235, 235, 235);
+    min-height: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.Info_box_container{
+   
+    background-color: rgba(159, 176, 185, 0.288);
+    min-height: 300px;
+    width: 65%;
+    margin: auto;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+@media (max-width: 1200px) {
+    .Info_box_container{
+        flex-direction: column;
+    }
+    
+    
+}
+
+.Img_info{
+
+    width: 500px;
+    height: 300px;
+    float: left;
+}
+.Img_info2{
+
+    width: 500px;
+    height: 300px;
+    float: right;
+}
+.InfoBoxes{
+    padding: 15px;
+    padding-top: 100px;
+    text-align: center;
+    width: 750px;
+    height: 300px;
+    float: right;
+}
+.InfoBoxes2{
+    padding: 15px;
+    padding-top: 100px;
+    text-align: center;
+    width: 750px;
+    height: 300px;
+    float: left;
+}
+
+.Info{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+}
+.Info2{
+    font-size: 17px;
+    font-weight: 550;
+    text-align: center;
+}
+/*-----------------------ContentBox-------------------------*/
+
+/*---------------------FooterBox-----------------------*/
+
+.FooterBox{
+    background-color: rgba(27, 43, 59, 0.829);
+    width:100%;
+    height: 280px;
+    margin-top: 50px;
+}
+.AdressBox{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    width:100%;
+    height: 280px;
+
+}
+
+.footerContainer{
+    
+    width: 600px;
+    min-height: 200px;
+    margin-left: 80px;
+}
+.AdressDetails{
+    
+    width: 600px;
+    height: 100px;
+
+    background-color:rgba(45, 52, 59, 0) ;
+
+}
+.AdressDetails2{
+    
+    width: 600px;
+    height: 100px;
+
+    background-color:rgba(45, 52, 59, 0) ;
+
+}
+.footerDetails{
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    color: rgb(193, 230, 255);
+    
+}
+.LogoBox2{
+    margin-right: 50px;
+    width: 300px;
+    height: 200px;
+    background-color:rgba(36, 52, 68, 0) ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo2{
+    
+    cursor: pointer;
+    width: 250px;
+    
+}
+/*---------------------FooterBox-----------------------*/
